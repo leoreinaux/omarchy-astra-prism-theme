@@ -2,7 +2,7 @@
 
 A dark Omarchy theme with lavender focus borders, mint and peach highlights, and a deep plum background. Six glass points and three orbital paths form the signature star, a visual nod to 6.3.
 
-![Astra Prism on Omarchy with the desktop dock and terminal palette](preview.png)
+![Astra Prism on Omarchy with Neovim, btop, Write, Fastfetch, cliamp and Files](preview.png)
 
 ## Install
 
